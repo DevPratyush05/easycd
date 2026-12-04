@@ -33,7 +33,6 @@ dependencies = []
 easycd = "easycd.__main__:main"
 
 [project.urls]
-[project.urls]
 Homepage = "https://github.com/DevPratyush05/easycd"
 Repository = "https://github.com/DevPratyush05/easycd"
 Issues = "https://github.com/DevPratyush05/easycd/issues"
