@@ -1,0 +1,15 @@
+include README.md
+include LICENSE
+include pyproject.toml
+
+# Bash integration shipped alongside the Python package.
+recursive-include shell *.sh
+recursive-include shell *.zsh
+recursive-include src/easycd/shell *.sh
+recursive-include src/easycd/shell *.zsh
+
+# Typing marker.
+include src/easycd/py.typed
+
+# Tests are part of the sdist for downstream verification.
+recursive-include tests *.py

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easycd"
+version = "0.1.0"
+description = "EasyCD: inline subdirectory picker for bash `cd` — adds a Space-Space picker without breaking anything."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Pratyush Sinha" }]
+keywords = ["cd", "directory", "picker", "readline", "bash", "terminal"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Shells",
+    "Topic :: Terminals",
+]
+# Standard library only — zero runtime dependencies.
+dependencies = []
+
+[project.scripts]
+easycd = "easycd.__main__:main"
+
+[project.urls]
+[project.urls]
+Homepage = "https://github.com/DevPratyush05/easycd"
+Repository = "https://github.com/DevPratyush05/easycd"
+Issues = "https://github.com/DevPratyush05/easycd/issues"
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["easycd*"]
+
+[tool.setuptools.package-data]
+easycd = ["py.typed", "shell/easycd.sh", "shell/easycd.zsh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
