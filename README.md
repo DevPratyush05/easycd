@@ -60,7 +60,8 @@ current shell); `easycd uninstall` + remove `pip` package.
 
 ```bash
 pipx install easycd && easycd install && pipx ensurepath   # bash; for zsh: `easycd install --shell zsh`
-# then reopen your shell, or: source ~/.bashrc   ;   easycd doctor
+                                                           # then reopen your shell, or:
+source ~/.bashrc  ;   easycd doctor
 ```
 
 - `pipx install easycd` installs the package (from PyPI; also `pipx install .` /
@@ -196,7 +197,7 @@ Unit (dirs/sorting/hidden/symlinks/perms/weird names; quoting round-trip; CDPATH
 
 ```bash
 source shell/easycd.sh            # in interactive bash
-mkdir -p /tmp/ec/{pictures,projects,videos,games}; cd /tmp/ec
+mkdir -p /tmp/ec/{pictures, projects, videos, games}; cd /tmp/ec
 # originals:
 cd                                # home
 cd projects                       # in
@@ -228,4 +229,4 @@ EasyCD/
 └── tests/                          # unit + pty integration
 ```
 
-**Phase status:** 1 packaging+`list` ✔ · 2 dirs+quote ✔ · 3 tty+keys+render+picker ✔ · 4 `pick` ✔ · 5 bash glue ✔ · 6 insert-visible accept ✔ · 7 install/uninstall/doctor + PTY regression ✔ · 8 README/config/hardening ✔.
+
